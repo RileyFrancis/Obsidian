@@ -7,4 +7,5 @@
 ## Thesis Options
 ### Foundation Model
 - Training a new foundation model is not possible. They require enormous amounts of data (often hundreds of thousands to millions of episodes) and often need tens to hundreds of high-end GPUs to train.
-- Fine tuning could be an option. There are existing models such as
+- Fine tuning could be an option. 
+## 
