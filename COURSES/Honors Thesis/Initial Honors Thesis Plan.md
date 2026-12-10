@@ -8,10 +8,11 @@
 ### Foundation Model
 - Training a new foundation model is not possible. They require enormous amounts of data (often hundreds of thousands to millions of episodes) and often need tens to hundreds of high-end GPUs to train.
 - Fine tuning an existing model is an option. These models are already trained on large datasets, and some are designed to adapt to a new robot with a small amount of data (roughly an hour of driving the robot by hand and recording camera images and movement).
-
-**Image-goal navigation models** (Berkeley: GNM → ViNT → NoMaD)
+	- Something new would have to be added to this because this is not necessarily new work
+#### Image-goal navigation models 
+- Berkeley's models: GNM -> ViNT -> NoMaD
 - Input: RGB camera images. The goal is given as a picture of the destination, not as words.
-- Small (about 20–30M parameters), so they can run on the Go2's onboard Jetson (EDU model).
+- Small (about 20–30M parameters), so they could run on a laptop (or a small add-on computer) with commands streamed to the robot. Our robot is the Go2 **Pro**, which doesn't have the EDU's onboard Jetson for user code.
 - Pretrained on data from many robot types, including legged robots. Open-source code and weights (`visualnav-transformer` repo).
 - **ViNT:** navigates to a goal image; designed to be fine tuned for new tasks.
 - **NoMaD:** newer; can both navigate to a goal image and explore without a goal while avoiding obstacles.
@@ -38,3 +39,7 @@ Use existing foundation models for language understanding and perception, combin
 4. **Actions:** navigation on the map, plus the Go2's built-in commands (sit, stand, etc.)
 
 **Possible new contribution (according to Claude):** understanding vague and speaker-relative spatial language, like "the other end of the room," "over there," or "behind me." Most existing work uses clear landmarks ("go to the red chair").
+## Hardware Reminder
+- Unitree Go2 (Pro)
+- RGB (no depth without an attached depth camera)
+- LiDAR (rotational - not sure what model specifically)
