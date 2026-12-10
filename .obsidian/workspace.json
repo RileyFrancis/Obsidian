@@ -20,6 +20,20 @@
               "icon": "lucide-file",
               "title": "Initial Honors Thesis Plan"
             }
+          },
+          {
+            "id": "3dfc8403530c2dd9",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://arxiv.org/pdf/2608.03143",
+                "title": "From Routes to Steps: Separating Semantic Progress from Local Execution in Vision-and-Language Navigation",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "From Routes to Steps: Separating Semantic Progress from Local Execution in Vision-and-Language Navigation"
+            }
           }
         ]
       }
@@ -193,13 +207,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "78a60046cd749609",
+  "active": "aa03c5f004d4244e",
   "lastOpenFiles": [
+    "COURSES/Honors Thesis/Initial Honors Thesis Plan.md",
+    "COURSES/Honors Thesis/Initial Honors Thesis Plan.md.tmp.19468.a401302a3c85",
+    "COURSES/Honors Thesis/Initial Honors Thesis Plan.md.tmp.19468.4f1094a7aa24",
+    "COURSES/Honors Thesis/Initial Honors Thesis Plan.md.tmp.19468.42ee29389364",
+    "COURSES/Honors Thesis/Initial Honors Thesis Plan.md.tmp.19468.355b4fc6dc43",
     "COURSES/Honors Thesis/Initial Honors Thesis Plan.md.tmp.19468.299a959ae0ff",
     "COURSES/Honors Thesis/Initial Honors Thesis Plan.md.tmp.3056.02ab7823361c",
     "COURSES/Honors Thesis/Initial Honors Thesis Plan.md.tmp.3056.63863faf4b08",
     "COURSES/Honors Thesis/Initial Honors Thesis Plan.md.tmp.3056.4e71dd061209",
-    "COURSES/Honors Thesis/Initial Honors Thesis Plan.md",
     "COURSES/Honors Thesis",
     "Other Stuff/Board Game/Board Game.md",
     "COURSES",
@@ -212,13 +230,8 @@
     "Other Stuff/COURSE ARCHIVE/MATH 3330/MATH 3330 Homework 2.md",
     "Other Stuff/COURSE ARCHIVE/MATH 3330/MATH 3330 Homework 3.md",
     "Other Stuff/COURSE ARCHIVE/MATH 3330/MATH 3330 Homework 1.md",
-    "Other Stuff/COURSE ARCHIVE/MATH 3330",
     "Other Stuff/COURSE ARCHIVE/ECON 1201/ECON 1201.md",
-    "Other Stuff/COURSE ARCHIVE/ECON 1201",
-    "Other Stuff/COURSE ARCHIVE/SDP/Habitat-Lab Installation and Run Output.pdf",
     "Other Stuff/COURSE ARCHIVE/SDP/Habitat-Lab Installation and Run Output.md",
-    "Other Stuff/COURSE ARCHIVE/SDP",
-    "Other Stuff/COURSE ARCHIVE/CSE 3150/Labs/day_18_lab/src/main.cpp",
     "Other Stuff/COURSE ARCHIVE/CSE 3150/Labs/Over The Wire/Passwords.md",
     "Other Stuff/COURSE ARCHIVE/CSE 3150/Labs/Over The Wire/Notes.md",
     "Other Stuff/COURSE ARCHIVE/CSE 3150/Homework/day_14_hw/README.md",
